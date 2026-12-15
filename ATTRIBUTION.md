@@ -8,6 +8,12 @@ The UI icons are SVG files in `crates/ui-egui/icons/`, one row each below. Gener
 
 | Asset | Author | Source | Licence | Notes |
 |---|---|---|---|---|
+| `docs/ribbon-library/coast.svg` | WordCraft contributors | Original vector illustration of a lighthouse and coast, drawn in SVG for the proposal | MIT OR Apache-2.0 | Sample document |
+| `docs/ribbon-library/native.js` | WordCraft contributors | WordCraft SVG icons at d18d9a376b, sized for the browser. [Per-icon credits](docs/ribbon-library/Icon-credits.md) | MIT | Ribbon preview |
+| `docs/ribbon-library/symbols.js` | WordCraft contributors | Original paths drawn for the gallery | MIT OR Apache-2.0 | Controls |
+| `docs/ribbon-library/index.html` | WordCraft contributors | Original inline vector artwork for the proposal | MIT OR Apache-2.0 | Header |
+| `docs/ribbon-library/studio.js` | WordCraft contributors | Original SVG diagrams and sample prose | MIT OR Apache-2.0 | Gallery and editor |
+| `docs/ribbon-library/library.css` | WordCraft contributors | Original inline chevron paths | MIT OR Apache-2.0 | Selection controls |
 | `egui` dependency: `epaint_default_fonts/fonts/egui-icons.ttf` | John Slegers (emoji-icon-font) | https://github.com/storytold/egui/blob/173cc7375d35dc5fbc5b5d0994fdf787f547c5d1/crates/epaint_default_fonts/fonts/egui-icons.txt; original https://github.com/jslegers/emoji-icon-font | MIT (full copyright and permission text in NOTICE) | Small egui special-icon subset; embedded by default_fonts, retained in FontDefinitions::default() |
 | `egui` dependency: `epaint_default_fonts/fonts/emoji-icon-font.ttf` | John Slegers | https://github.com/storytold/egui/blob/173cc7375d35dc5fbc5b5d0994fdf787f547c5d1/crates/epaint_default_fonts/fonts/emoji-icon-font-mit-license.txt; original https://github.com/jslegers/emoji-icon-font | MIT (full copyright and permission text in NOTICE) | Parent monochrome icon/emoji face embedded by monochrome_emoji_fonts; separate from the egui-icons subset |
 | `assets/app-icon/wordcraft-1024.png` | WordCraft contributors | original artwork drawn in SVG (`assets/app-icon/wordcraft.svg`), rendered by `packaging/icons.sh` | MIT OR Apache-2.0 | Placeholder app icon until the WordCraft mascot drawing lands |
