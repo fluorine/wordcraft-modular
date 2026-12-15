@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ribbon Library Proposal · WordCraft</title>
+<meta name="description" content="Explore WordCraft ribbon layouts, test commands on an editable sample and compare your favorites.">
+<script src="appearance.js"></script>
+<link rel="stylesheet" href="library.css">
+<script defer src="native.js"></script>
+<script defer src="symbols.js"></script>
+<script defer src="layouts.js"></script>
+<script defer src="analysis.js"></script>
+<script defer src="studio.js"></script>
+<script defer src="contribute.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<div class="brand"><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><path d="M1 8h9l8 25H9Z" fill="#2144cb"/><path d="M9 33 17 8h8l-8 25Z" fill="#6598ff"/><path d="M17 8h8l8 25h-8Z" fill="#254de1"/><path d="M25 33 32 8h8l-8 25Z" fill="#5596ff"/></svg>WordCraft</div>
+<i></i><span class="subbrand">Design proposals</span>
+<div class="spacer"></div>
+<label class="appearance" title="Appearance">
+<svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10" cy="10" r="8"/><path d="M10 2a8 8 0 0 1 0 16Z" fill="currentColor"/></svg>
+<select id="appearance" aria-label="Appearance"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+<button id="contribute" aria-haspopup="dialog"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 18 18"><path d="M2 9H16M9 2V16" stroke="currentColor" stroke-width="1.7"/></svg>Contribute</button>
+<a class="github" href="https://github.com/fluorine/wordcraft-modular/tree/codex/ribbon-library-proposal/docs/ribbon-library" target="_blank" rel="noopener noreferrer" title="View the proposal branch on GitHub"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="4" cy="4" r="2"/><circle cx="4" cy="14" r="2"/><circle cx="14" cy="4" r="2"/><path d="M4 6v6m10-6q0 4-5 4t-5 3"/></svg>GitHub</a>
+</div></header>
+<main class="wrap">
+<section class="intro"><div><h1>Ribbon Library Proposal</h1><p>Try different layouts on the same editable document. Star your favorites to compare them.</p></div>
+<div class="modebar"><div class="switch"><button id="gallery"><span data-icon="grid"></span>Gallery</button><button id="compare"><span data-icon="compare"></span>Compare</button><button id="implement"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.65" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 5 1 10 5 15M15 5 19 10 15 15M12 3 8 17"/></svg>How to implement</button></div></div></section>
+<div id="cards" aria-label="Ribbon layouts"></div>
+<section id="implementation" hidden aria-label="Implementation plan"></section>
+<div id="info"></div>
+<section id="workspace" aria-label="Interactive ribbon preview">
+<div id="quick"></div><div id="ribbons"></div>
+<div id="desk">
+<div id="ruler" aria-hidden="true"></div><div id="paper">
+<div id="edit" contenteditable="true" spellcheck="false" role="textbox" aria-multiline="true" aria-label="Editable sample document"></div>
+</div>
+</div>
+<div id="status"><span id="words"></span><span id="feedback" role="status"></span><div class="spacer"></div><button data-action="minus" aria-label="Zoom out">−</button><span id="zoom"></span><button data-action="plus" aria-label="Zoom in">+</button></div>
+</section>
+<section id="paths"></section>
+<footer>WordCraft · Ribbon Library Proposal <span>Browser prototype · Favorites stay on this device</span></footer>
+</main>
+<dialog id="modal" aria-labelledby="title"></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
